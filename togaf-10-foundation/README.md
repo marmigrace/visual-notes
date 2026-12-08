@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Habit-Think_Win_Win-F43F5E?style=flat-square" alt="Habit: Think Win Win" />
 </p>
 
-Eighty-four hand-drawn visual study notes covering the TOGAF 10 Foundation syllabus from concepts and definitions through to the ADM, techniques, application, governance, and architecture content. Click any card to open the full-resolution image.
+Eighty-four AI-generated visual study notes covering the TOGAF 10 Foundation syllabus from concepts and definitions through to the ADM, techniques, application, governance, and architecture content. Click any card to open the full-resolution image.
 
 ## 00 Series
 
