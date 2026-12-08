@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Habit-Synergize-F97316?style=flat-square" alt="Habit: Synergize" />
 </p>
 
-Forty-five hand-drawn visual notes rebuilt on the 2026 FinOps Framework, covering all six modules from core definitions and personas through to capabilities, scopes, and adoption. Click any card to open the full-resolution image.
+Forty-five AI-generated visual notes rebuilt on the 2026 FinOps Framework, covering all six modules from core definitions and personas through to capabilities, scopes, and adoption. Click any card to open the full-resolution image.
 
 ## Module 00: Series Overview
 

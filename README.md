@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-  <img src="assets/banner.svg" width="100%" alt="Visual Notes by Marmi Grace Richardson: hand-drawn sketchnotes on architecture, AI, cloud, delivery and anything worth remembering. One idea per page." />
+  <img src="assets/banner.svg" width="100%" alt="Visual Notes by Marmi Grace Richardson: AI-generated visual notes on architecture, AI, cloud, delivery and anything worth remembering. One idea per page." />
 </picture>
 
 <p align="center">
@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <em>My public visual notebook. One-page hand-drawn notes on whatever I am learning, building, or unpacking, from enterprise frameworks and AI workflows to cloud architecture and everyday mental models.</em>
+  <em>My public visual notebook. One-page AI-generated visual notes on whatever I am learning, building, or unpacking, from enterprise frameworks and AI workflows to cloud architecture and everyday mental models.</em>
 </p>
 
 ---
@@ -69,7 +69,7 @@ Click any page below to open the full-resolution image, or explore the collectio
 | **PRINCE2 7 Foundation** | Project delivery, governance, and exam revision (16 pages) | Live | [Browse Gallery](prince2-7-foundation/README.md) |
 | **TOGAF 10 Foundation** | Enterprise architecture concepts, ADM, and governance (84 pages) | Live | [Browse Gallery](togaf-10-foundation/README.md) |
 | **FinOps Certified Practitioner (2026)** | Cloud and technology value management (45 pages) | Live | [Browse Gallery](finops-certified-practitioner/README.md) |
-| **Ideas, AI & Topics** | Standalone sketchnotes on AI workflows, Architecture as Code, cloud patterns, and anything else that sparks curiosity | Open | [Explore Topics](ideas-and-topics/README.md) |
+| **Ideas, AI & Topics** | Standalone visual notes on AI workflows, Architecture as Code, cloud patterns, and anything else that sparks curiosity | Open | [Explore Topics](ideas-and-topics/README.md) |
 
 ### On the Horizon
 
@@ -86,7 +86,7 @@ Future visual note sets and standalone sketches may cover **Architecture as Code
     </td>
     <td valign="middle">
       <strong>Hi, I am Marmi Grace Richardson.</strong><br />
-      I learn best by turning dense ideas into clean, one-page visual notes. Everything in this repository follows the same notebook style: hand-lettered script, simple doodles, a four-colour marker palette (teal, orange, pink, and sky blue), and one clear <strong>Key Insight</strong> at the bottom of every page.
+      I learn best by turning dense ideas into clean, one-page visual notes. Every page here is generated with Google Gemini, as an experiment in what its image generation can do, in the same notebook style: hand-lettered script, simple doodles, a four-colour marker palette (teal, orange, pink, and sky blue), and one clear <strong>Key Insight</strong> at the bottom of every page.
     </td>
   </tr>
 </table>
@@ -95,6 +95,7 @@ Future visual note sets and standalone sketches may cover **Architecture as Code
 
 ## Disclaimers and Attribution
 
+* **AI-generated:** Every note image in this repository was generated with Google Gemini, as an experiment in what its image generation can do. They are study aids, not hand-drawn originals.
 * **Personal notes only:** All pages in this repository are personal, unofficial notes created for learning and sharing. Nothing here reproduces paid exam questions, official courseware, or proprietary workplace material.
 * **Trademarks:** PRINCE2 is a registered trademark of PeopleCert. TOGAF is a registered trademark of The Open Group.
 * **FinOps:** FinOps visual notes are adapted from the [FinOps Framework](https://www.finops.org/framework/) by the FinOps Foundation, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
