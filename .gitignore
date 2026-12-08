@@ -1,0 +1,16 @@
+# macOS and Windows OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# Python helper cache
+__pycache__/
+*.py[cod]
+.venv/
+
+# Editor temporary files
+.vscode/
+*.swp
+*.tmp
