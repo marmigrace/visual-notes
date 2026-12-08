@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Visual Notes banner, dark theme">
+  <defs>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.4" fill="#2F403D" opacity="0.65" />
+    </pattern>
+    <linearGradient id="tealBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D9488" />
+      <stop offset="100%" stop-color="#0F766E" />
+    </linearGradient>
+  </defs>
+
+  <!-- Warm off-white paper card -->
+  <rect x="8" y="8" width="1184" height="304" rx="22" fill="#111A19" stroke="#0D9488" stroke-width="3" />
+  <rect x="16" y="16" width="1168" height="288" rx="16" fill="url(#dotGrid)" />
+
+  <!-- Top stitched teal header strip -->
+  <path d="M 16 32 Q 16 16 32 16 L 1168 16 Q 1184 16 1184 32 L 1184 68 L 16 68 Z" fill="url(#tealBar)" />
+  <line x1="28" y1="60" x2="1172" y2="60" stroke="#F0FDFA" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.7" />
+  <text x="44" y="48" font-family="ui-rounded, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#F0FDFA" letter-spacing="0.6">MARMI GRACE RICHARDSON  ·  VISUAL NOTES</text>
+
+  <!-- Right pill badge in header -->
+  <rect x="972" y="27" width="184" height="28" rx="14" fill="#F0FDFA" />
+  <text x="1064" y="46" text-anchor="middle" font-family="ui-rounded, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#0D9488">ONE IDEA PER PAGE</text>
+
+  <!-- Four marker colour dots (Teal, Orange, Pink, Sky Blue) -->
+  <circle cx="80" cy="140" r="10" fill="#0D9488" />
+  <circle cx="108" cy="140" r="10" fill="#F97316" />
+  <circle cx="136" cy="140" r="10" fill="#F43F5E" />
+  <circle cx="164" cy="140" r="10" fill="#3B82F6" />
+
+  <!-- Main Title -->
+  <text x="600" y="158" text-anchor="middle" font-family="ui-rounded, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="54" font-weight="800" fill="#2DD4BF" letter-spacing="-0.5">Visual Notes</text>
+
+  <!-- Double Coral Pink hand-drawn style underline -->
+  <path d="M 410 174 Q 600 166 790 174" fill="none" stroke="#F43F5E" stroke-width="4.5" stroke-linecap="round" />
+  <path d="M 435 183 Q 600 177 765 183" fill="none" stroke="#F43F5E" stroke-width="2.5" stroke-linecap="round" opacity="0.75" />
+
+  <!-- Sparkle doodles -->
+  <g fill="#F97316">
+    <path d="M 380 122 L 384 132 L 394 136 L 384 140 L 380 150 L 376 140 L 366 136 L 376 132 Z" />
+    <path d="M 820 118 L 823 125 L 830 128 L 823 131 L 820 138 L 817 131 L 810 128 L 817 125 Z" />
+  </g>
+  <g fill="#3B82F6">
+    <path d="M 844 148 L 846 153 L 851 155 L 846 157 L 844 162 L 842 157 L 837 155 L 842 153 Z" />
+    <path d="M 356 152 L 358 156 L 362 158 L 358 160 L 356 164 L 354 160 L 350 158 L 354 156 Z" />
+  </g>
+
+  <!-- Subtitle -->
+  <text x="600" y="220" text-anchor="middle" font-family="ui-rounded, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="21" font-weight="500" fill="#E4E4E7">AI-generated visual notes on architecture, AI, cloud, delivery and anything worth remembering</text>
+
+  <!-- Highlight pill tags at bottom -->
+  <rect x="176" y="246" width="196" height="36" rx="18" fill="#123B36" stroke="#0D9488" stroke-width="2" />
+  <text x="274" y="269" text-anchor="middle" font-family="ui-rounded, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#5EEAD4">Architecture &amp; Cloud</text>
+
+  <rect x="392" y="246" width="196" height="36" rx="18" fill="#3D2614" stroke="#F97316" stroke-width="2" />
+  <text x="490" y="269" text-anchor="middle" font-family="ui-rounded, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#FDBA74">AI &amp; Study Systems</text>
+
+  <rect x="608" y="246" width="196" height="36" rx="18" fill="#3F1A22" stroke="#F43F5E" stroke-width="2" />
+  <text x="706" y="269" text-anchor="middle" font-family="ui-rounded, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#FDA4AF">Frameworks &amp; Certs</text>
+
+  <rect x="824" y="246" width="196" height="36" rx="18" fill="#172A4A" stroke="#3B82F6" stroke-width="2" />
+  <text x="922" y="269" text-anchor="middle" font-family="ui-rounded, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#93C5FD">Ideas &amp; Mental Models</text>
+</svg>

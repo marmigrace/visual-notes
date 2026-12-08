@@ -1,0 +1,2 @@
+# Keep the helper script out of the language bar: this is a notes repository, not a Python project.
+optimise_images.py linguist-detectable=false
