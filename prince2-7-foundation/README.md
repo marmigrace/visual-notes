@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Habit-Sharpen_the_Saw-F97316?style=flat-square" alt="Habit: Sharpen the Saw" />
 </p>
 
-Sixteen hand-drawn visual study notes covering the full PRINCE2 7 Foundation syllabus from initial setup through to exam day. Click any card to open the full-resolution image.
+Sixteen AI-generated visual study notes covering the full PRINCE2 7 Foundation syllabus from initial setup through to exam day. Click any card to open the full-resolution image.
 
 <table>
   <tr>
