@@ -4,13 +4,13 @@
 
 <p align="center">
   <a href="prince2-7-foundation/README.md">
-    <img src="https://img.shields.io/badge/PRINCE2_7_Foundation-16_Notes_Live-0D9488?style=for-the-badge" alt="PRINCE2 7 Foundation: 16 Notes Live" />
+    <img src="https://img.shields.io/badge/PRINCE2_7_Foundation-16_Pages_Live-0D9488?style=for-the-badge" alt="PRINCE2 7 Foundation: 16 Pages Live" />
   </a>
   <a href="togaf-10-foundation/README.md">
-    <img src="https://img.shields.io/badge/TOGAF_10_Foundation-In_Progress-F97316?style=for-the-badge" alt="TOGAF 10 Foundation: In Progress" />
+    <img src="https://img.shields.io/badge/TOGAF_10_Foundation-84_Pages_Live-0D9488?style=for-the-badge" alt="TOGAF 10 Foundation: 84 Pages Live" />
   </a>
   <a href="finops-certified-practitioner/README.md">
-    <img src="https://img.shields.io/badge/FinOps_2026-In_Progress-3B82F6?style=for-the-badge" alt="FinOps 2026: In Progress" />
+    <img src="https://img.shields.io/badge/FinOps_2026-45_Pages_Live-0D9488?style=for-the-badge" alt="FinOps 2026: 45 Pages Live" />
   </a>
   <a href="ideas-and-topics/README.md">
     <img src="https://img.shields.io/badge/Ideas_%26_Topics-Open_Collection-F43F5E?style=for-the-badge" alt="Ideas and Topics: Open Collection" />
@@ -66,8 +66,8 @@ Click any page below to open the full-resolution image, or explore the collectio
 | Collection | Focus | Status | Link |
 | :--- | :--- | :---: | :--- |
 | **PRINCE2 7 Foundation** | Project delivery, governance, and exam revision (16 pages) | Live | [Browse Gallery](prince2-7-foundation/README.md) |
-| **TOGAF 10 Foundation** | Enterprise architecture concepts, ADM, and governance | In Progress | [View Roadmap](togaf-10-foundation/README.md) |
-| **FinOps Certified Practitioner (2026)** | Cloud and technology value management | In Progress | [View Roadmap](finops-certified-practitioner/README.md) |
+| **TOGAF 10 Foundation** | Enterprise architecture concepts, ADM, and governance (84 pages) | Live | [Browse Gallery](togaf-10-foundation/README.md) |
+| **FinOps Certified Practitioner (2026)** | Cloud and technology value management (45 pages) | Live | [Browse Gallery](finops-certified-practitioner/README.md) |
 | **Ideas, AI & Topics** | Standalone sketchnotes on AI workflows, Architecture as Code, cloud patterns, and anything else that sparks curiosity | Open | [Explore Topics](ideas-and-topics/README.md) |
 
 ### On the Horizon
