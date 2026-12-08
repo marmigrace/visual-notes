@@ -1,6 +1,7 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Visual Notes Banner" width="100%" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+  <img src="assets/banner.svg" width="100%" alt="Visual Notes by Marmi Grace Richardson: hand-drawn sketchnotes on architecture, AI, cloud, delivery and anything worth remembering. One idea per page." />
+</picture>
 
 <p align="center">
   <a href="prince2-7-foundation/README.md">
