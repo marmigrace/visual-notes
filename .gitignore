@@ -14,3 +14,13 @@ __pycache__/
 .vscode/
 *.swp
 *.tmp
+
+# Local secrets and agent settings (baseline BL-05)
+.env
+.env.local
+.env.production
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Build output and IDE folders (baseline BL-17)
+*.pyc

@@ -3,6 +3,8 @@
   <img src="assets/banner.svg" width="100%" alt="Visual Notes by Marmi Grace Richardson: AI-generated visual notes on architecture, AI, cloud, delivery and anything worth remembering. One idea per page." />
 </picture>
 
+<h1 align="center">Visual notes</h1>
+
 <p align="center">
   <a href="prince2-7-foundation/README.md">
     <img src="https://img.shields.io/badge/PRINCE2_7_Foundation-16_Pages_Live-0D9488?style=for-the-badge" alt="PRINCE2 7 Foundation: 16 Pages Live" />
@@ -19,14 +21,29 @@
 </p>
 
 <p align="center">
-  <em>My public visual notebook. One-page AI-generated visual notes on whatever I am learning, building, or unpacking, from enterprise frameworks and AI workflows to cloud architecture and everyday mental models.</em>
+  <em>My public visual notebook. One-page AI-generated visual notes on whatever I am learning, building or breaking down, from enterprise frameworks and AI workflows to cloud architecture and everyday mental models.</em>
 </p>
+
+**Status:** Active. Three collections are live and Ideas and Topics is open.
+
+## Contents
+
+- [Getting started](#getting-started)
+- [Featured notes](#featured-notes)
+- [Collections](#collections)
+- [The visual style](#the-visual-style)
+- [Disclaimers and attribution](#disclaimers-and-attribution)
+- [Contributing](#contributing)
+- [Security](#security)
+- [Licence](#licence)
+
+## Getting started
+
+Click any featured page to open the full-resolution image, or open a collection from the [Collections](#collections) table.
 
 ---
 
-## Featured Notes
-
-Click any page below to open the full-resolution image, or explore the collections further down.
+## Featured notes
 
 <table>
   <tr>
@@ -66,18 +83,18 @@ Click any page below to open the full-resolution image, or explore the collectio
 
 | Collection | Focus | Status | Link |
 | :--- | :--- | :---: | :--- |
-| **PRINCE2 7 Foundation** | Project delivery, governance, and exam revision (16 pages) | Live | [Browse Gallery](prince2-7-foundation/README.md) |
-| **TOGAF 10 Foundation** | Enterprise architecture concepts, ADM, and governance (84 pages) | Live | [Browse Gallery](togaf-10-foundation/README.md) |
+| **PRINCE2 7 Foundation** | Project delivery, governance and exam revision (16 pages) | Live | [Browse Gallery](prince2-7-foundation/README.md) |
+| **TOGAF 10 Foundation** | Enterprise architecture concepts, ADM and governance (84 pages) | Live | [Browse Gallery](togaf-10-foundation/README.md) |
 | **FinOps Certified Practitioner (2026)** | Cloud and technology value management (45 pages) | Live | [Browse Gallery](finops-certified-practitioner/README.md) |
-| **Ideas, AI & Topics** | Standalone visual notes on AI workflows, Architecture as Code, cloud patterns, and anything else that sparks curiosity | Open | [Explore Topics](ideas-and-topics/README.md) |
+| **Ideas, AI & Topics** | Standalone visual notes on AI workflows, Architecture as Code, cloud patterns and anything else that sparks curiosity | Open | [Explore Topics](ideas-and-topics/README.md) |
 
 ### On the Horizon
 
-Future visual note sets and standalone sketches may cover **Architecture as Code**, **AI Governance & Agentic Workflows**, **Microsoft Azure**, **ISO/IEC 27001**, **ITIL 4**, **Agile & Scrum**, and **Well-Architected delivery**.
+Future note sets and standalone notes may cover Architecture as Code, AI Governance & Agentic Workflows, Microsoft Azure, ISO/IEC 27001, ITIL 4, Agile & Scrum and Well-Architected delivery.
 
 ---
 
-## The Visual Style
+## The visual style
 
 <table>
   <tr>
@@ -86,17 +103,28 @@ Future visual note sets and standalone sketches may cover **Architecture as Code
     </td>
     <td valign="middle">
       <strong>Hi, I am Marmi Grace Richardson.</strong><br />
-      I learn best by turning dense ideas into clean, one-page visual notes. Every page here is generated with Google Gemini, as an experiment in what its image generation can do, in the same notebook style: hand-lettered script, simple doodles, a four-colour marker palette (teal, orange, pink, and sky blue), and one clear <strong>Key Insight</strong> at the bottom of every page.
+      I learn best by turning dense ideas into clean, one-page visual notes. Every page here is generated with Google Gemini, as an experiment in what its image generation can do. All of them use the same notebook style: a handwriting-style script, simple doodles, a four-colour marker palette (teal, orange, pink and sky blue) and one clear <strong>Key Insight</strong> at the bottom of every page.
     </td>
   </tr>
 </table>
 
 ---
 
-## Disclaimers and Attribution
+## Disclaimers and attribution
 
-* **AI-generated:** Every note image in this repository was generated with Google Gemini, as an experiment in what its image generation can do. They are study aids, not hand-drawn originals.
-* **Personal notes only:** All pages in this repository are personal, unofficial notes created for learning and sharing. Nothing here reproduces paid exam questions, official courseware, or proprietary workplace material.
-* **Trademarks:** PRINCE2 is a registered trademark of PeopleCert. TOGAF is a registered trademark of The Open Group.
-* **FinOps:** FinOps visual notes are adapted from the [FinOps Framework](https://www.finops.org/framework/) by the FinOps Foundation, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-* **Licence:** The notes and images are shared under [CC BY 4.0](LICENSE): reuse them with credit to Marmi Grace Richardson. The image script `optimise_images.py` is [MIT](LICENSE-CODE). The licence covers my own notes only; it grants no rights in the frameworks they summarise or in anyone's trademarks.
+* Every note image in this repository was generated with Google Gemini, as an experiment in what its image generation can do. They are study aids, not hand-drawn originals.
+* All pages in this repository are personal, unofficial notes created for learning and sharing. Nothing here reproduces paid exam questions, official courseware or proprietary workplace material.
+* PRINCE2 is a registered trademark of PeopleCert. TOGAF is a registered trademark of The Open Group.
+* FinOps visual notes are adapted from the [FinOps Framework](https://www.finops.org/framework/) by the FinOps Foundation, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Contributing
+
+Changes start as an issue, raised through intake. Then open a draft pull request that closes it with `Closes #n`. This repository has no single check command yet, so [AGENTS.md](AGENTS.md) says which baseline report to run first.
+
+## Security
+
+[SECURITY.md](SECURITY.md) says how to report a problem privately.
+
+## Licence
+
+The notes and images are shared under [CC BY 4.0](LICENSE). Reuse them with credit to Marmi Grace Richardson. The image script `optimise_images.py` is [MIT](LICENSE-CODE). The licence covers my own notes only. It grants no rights in the frameworks they summarise or in anyone's trademarks.
