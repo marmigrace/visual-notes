@@ -99,3 +99,4 @@ Future visual note sets and standalone sketches may cover **Architecture as Code
 * **Personal notes only:** All pages in this repository are personal, unofficial notes created for learning and sharing. Nothing here reproduces paid exam questions, official courseware, or proprietary workplace material.
 * **Trademarks:** PRINCE2 is a registered trademark of PeopleCert. TOGAF is a registered trademark of The Open Group.
 * **FinOps:** FinOps visual notes are adapted from the [FinOps Framework](https://www.finops.org/framework/) by the FinOps Foundation, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+* **Licence:** The notes and images are shared under [CC BY 4.0](LICENSE): reuse them with credit to Marmi Grace Richardson. The image script `optimise_images.py` is [MIT](LICENSE-CODE). The licence covers my own notes only; it grants no rights in the frameworks they summarise or in anyone's trademarks.
