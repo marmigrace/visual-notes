@@ -1,0 +1,14 @@
+# Monthly and grouped, so updates cost at most one pull request per ecosystem a month.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    cooldown:
+      default-days: 7
+    groups:
+      github_actions:
+        patterns: ["*"]
+    commit-message:
+      prefix: "ci"
