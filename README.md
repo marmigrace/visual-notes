@@ -128,3 +128,7 @@ Changes start as an issue, raised through intake. Then open a draft pull request
 ## Licence
 
 The notes and images are shared under [CC BY 4.0](LICENSE). Reuse them with credit to Marmi Grace Richardson. The image script `optimise_images.py` is [MIT](LICENSE-CODE). The licence covers my own notes only. It grants no rights in the frameworks they summarise or in anyone's trademarks.
+
+---
+
+<p align="center"><a href="https://github.com/marmigrace"><img src="assets/avatar.jpeg" height="120" alt="Marmi Grace Richardson visual notes avatar"></a> <img src="assets/obie-and-yuki.jpg" height="120" alt="Watercolour of Yuki, a cream long-haired dachshund with red speckles, and Obie, a black and tan long-haired dachshund, beside a code review with a pawprint stamp. AI-generated with Gemini."><br><sub>Built by <a href="https://github.com/marmigrace">Marmi</a>. Reviewed by Yuki and Obie, mostly for snacks. Dog illustration AI-generated with Gemini.</sub></p>
