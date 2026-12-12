@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <em>My public visual notebook. One-page AI-generated visual notes on whatever I am learning, building or breaking down, from enterprise frameworks and AI workflows to cloud architecture and everyday mental models.</em>
+  <em>My public visual notebook. One-page AI-generated visual notes on whatever I'm learning, building or breaking down, from enterprise frameworks and AI workflows to cloud architecture and everyday mental models. Think of it as study notes from someone who reads the very long official guides, so you can start with one page.</em>
 </p>
 
 **Status:** Active. Three collections are live and Ideas and Topics is open.
@@ -102,8 +102,8 @@ Future note sets and standalone notes may cover Architecture as Code, AI Governa
       <img src="assets/avatar.jpeg" alt="Marmi Grace Richardson visual notes avatar" width="110" />
     </td>
     <td valign="middle">
-      <strong>Hi, I am Marmi Grace Richardson.</strong><br />
-      I learn best by turning dense ideas into clean, one-page visual notes. Every page here is generated with Google Gemini, as an experiment in what its image generation can do. All of them use the same notebook style: a handwriting-style script, simple doodles, a four-colour marker palette (teal, orange, pink and sky blue) and one clear <strong>Key Insight</strong> at the bottom of every page.
+      <strong>Hi, I'm Marmi Grace Richardson.</strong><br />
+      I learn best when a dense idea fits on one page. Every page here is generated with Google Gemini, as an experiment in what its image generation can do. Trust me, my own handwriting would not have helped anyone. All of them use the same notebook style: a handwriting-style script, simple doodles, a four-colour marker palette (teal, orange, pink and sky blue) and one clear <strong>Key Insight</strong> at the bottom of every page.
     </td>
   </tr>
 </table>
