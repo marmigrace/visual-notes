@@ -112,8 +112,8 @@ Future note sets and standalone notes may cover Architecture as Code, AI Governa
 
 ## Disclaimers and attribution
 
-* Every note image in this repository was generated with Google Gemini, as an experiment in what its image generation can do. They are study aids, not hand-drawn originals.
-* All pages in this repository are personal, unofficial notes created for learning and sharing. Nothing here reproduces paid exam questions, official courseware or proprietary workplace material.
+* Every note image here was generated with Google Gemini. They are study aids, not hand-drawn originals.
+* All pages here are personal, unofficial notes made for learning and sharing. Nothing here reproduces paid exam questions, official courseware or proprietary workplace material.
 * PRINCE2 is a registered trademark of PeopleCert. TOGAF is a registered trademark of The Open Group.
 * FinOps visual notes are adapted from the [FinOps Framework](https://www.finops.org/framework/) by the FinOps Foundation, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
