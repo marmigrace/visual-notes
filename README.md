@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <em>My public visual notebook. One-page AI-generated visual notes on whatever I am learning, building or breaking down, from enterprise frameworks and AI workflows to cloud architecture and everyday mental models.</em>
+  <em>My public visual notebook. One-page AI-generated visual notes on whatever I'm learning, building or breaking down, from enterprise frameworks and AI workflows to cloud architecture and everyday mental models. Think of it as study notes from someone who reads the very long official guides, so you can start with one page.</em>
 </p>
 
 **Status:** Active. Three collections are live and Ideas and Topics is open.
@@ -102,8 +102,8 @@ Future note sets and standalone notes may cover Architecture as Code, AI Governa
       <img src="assets/avatar.jpeg" alt="Marmi Grace Richardson visual notes avatar" width="110" />
     </td>
     <td valign="middle">
-      <strong>Hi, I am Marmi Grace Richardson.</strong><br />
-      I learn best by turning dense ideas into clean, one-page visual notes. Every page here is generated with Google Gemini, as an experiment in what its image generation can do. All of them use the same notebook style: a handwriting-style script, simple doodles, a four-colour marker palette (teal, orange, pink and sky blue) and one clear <strong>Key Insight</strong> at the bottom of every page.
+      <strong>Hi, I'm Marmi Grace Richardson.</strong><br />
+      I learn best when a dense idea fits on one page. Every page here is generated with Google Gemini, as an experiment in what its image generation can do. Trust me, my own handwriting would not have helped anyone. All of them use the same notebook style: a handwriting-style script, simple doodles, a four-colour marker palette (teal, orange, pink and sky blue) and one clear <strong>Key Insight</strong> at the bottom of every page.
     </td>
   </tr>
 </table>
@@ -112,8 +112,8 @@ Future note sets and standalone notes may cover Architecture as Code, AI Governa
 
 ## Disclaimers and attribution
 
-* Every note image in this repository was generated with Google Gemini, as an experiment in what its image generation can do. They are study aids, not hand-drawn originals.
-* All pages in this repository are personal, unofficial notes created for learning and sharing. Nothing here reproduces paid exam questions, official courseware or proprietary workplace material.
+* Every note image here was generated with Google Gemini. They are study aids, not hand-drawn originals.
+* All pages here are personal, unofficial notes made for learning and sharing. Nothing here reproduces paid exam questions, official courseware or proprietary workplace material.
 * PRINCE2 is a registered trademark of PeopleCert. TOGAF is a registered trademark of The Open Group.
 * FinOps visual notes are adapted from the [FinOps Framework](https://www.finops.org/framework/) by the FinOps Foundation, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
@@ -128,3 +128,7 @@ Changes start as an issue, raised through intake. Then open a draft pull request
 ## Licence
 
 The notes and images are shared under [CC BY 4.0](LICENSE). Reuse them with credit to Marmi Grace Richardson. The image script `optimise_images.py` is [MIT](LICENSE-CODE). The licence covers my own notes only. It grants no rights in the frameworks they summarise or in anyone's trademarks.
+
+---
+
+<p align="center"><a href="https://github.com/marmigrace"><img src="assets/avatar.jpeg" height="120" alt="Marmi Grace Richardson visual notes avatar"></a> <img src="assets/obie-and-yuki.jpg" height="120" alt="Watercolour of Yuki, a cream long-haired dachshund with red speckles, and Obie, a black and tan long-haired dachshund, beside a code review with a pawprint stamp. AI-generated with Gemini."><br><sub>Built by <a href="https://github.com/marmigrace">Marmi</a>. Reviewed by Yuki and Obie, mostly for snacks. Dog illustration AI-generated with Gemini.</sub></p>
