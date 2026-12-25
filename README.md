@@ -24,7 +24,9 @@
   <em>My public visual notebook. One-page AI-generated visual notes on whatever I'm learning, building or breaking down, from enterprise frameworks and AI workflows to cloud architecture and everyday mental models. Think of it as study notes from someone who reads the very long official guides, so you can start with one page.</em>
 </p>
 
-**Status:** Active. Three collections are live and Ideas and Topics is open.
+**Status:** Active. Three collections are live and Ideas and Topics is open, with no notes published there yet.
+
+**Who it's for:** people revising PRINCE2 7, TOGAF 10 or FinOps 2026 who want one page per idea before the long official guides.
 
 ## Contents
 
@@ -40,6 +42,8 @@
 ## Getting started
 
 Click any featured page to open the full-resolution image, or open a collection from the [Collections](#collections) table.
+
+To check the repository locally (Git and Python 3 needed, standard library only), run `python3 scripts/check.py`. It checks that the local Markdown links resolve.
 
 ---
 
@@ -86,7 +90,7 @@ Click any featured page to open the full-resolution image, or open a collection 
 | **PRINCE2 7 Foundation** | Project delivery, governance and exam revision (16 pages) | Live | [Browse Gallery](prince2-7-foundation/README.md) |
 | **TOGAF 10 Foundation** | Enterprise architecture concepts, ADM and governance (84 pages) | Live | [Browse Gallery](togaf-10-foundation/README.md) |
 | **FinOps Certified Practitioner (2026)** | Cloud and technology value management (45 pages) | Live | [Browse Gallery](finops-certified-practitioner/README.md) |
-| **Ideas, AI & Topics** | Standalone visual notes on AI workflows, Architecture as Code, cloud patterns and anything else that sparks curiosity | Open | [Explore Topics](ideas-and-topics/README.md) |
+| **Ideas, AI & Topics** | Standalone visual notes on AI workflows, Architecture as Code, cloud patterns and anything else that sparks curiosity. No notes published yet; see the topics queue | Open | [Explore Topics](ideas-and-topics/README.md) |
 
 ### On the Horizon
 
@@ -119,7 +123,13 @@ Future note sets and standalone notes may cover Architecture as Code, AI Governa
 
 ## Contributing
 
-Changes start as an issue, raised through intake. Then open a draft pull request that closes it with `Closes #n`. This repository has no single check command yet, so [AGENTS.md](AGENTS.md) says which baseline report to run first.
+Changes start as an issue, raised through intake. Then open a draft pull request that closes it with `Closes #n`. Run `python3 scripts/check.py` before you push. [AGENTS.md](AGENTS.md) has the agent rules, including the baseline report.
+
+## Limits
+
+* The notes are AI-generated and can contain mistakes. Check anything you will rely on against the official framework or syllabus.
+* These are personal study notes. They are not official courseware, endorsed by or affiliated with PeopleCert, The Open Group or the FinOps Foundation.
+* Each collection covers only the scope named on its own page.
 
 ## Security
 

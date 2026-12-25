@@ -28,6 +28,7 @@ Forty-five AI-generated visual notes rebuilt on the 2026 FinOps Framework, cover
     <td align="center" valign="top" width="50%"></td>
   </tr>
 </table>
+
 ## Module 01: FinOps Today
 
 <table>
@@ -112,6 +113,7 @@ Forty-five AI-generated visual notes rebuilt on the 2026 FinOps Framework, cover
     </td>
   </tr>
 </table>
+
 ## Module 02: Principles and Personas
 
 <table>
@@ -176,6 +178,7 @@ Forty-five AI-generated visual notes rebuilt on the 2026 FinOps Framework, cover
     </td>
   </tr>
 </table>
+
 ## Module 03: The Framework in Motion
 
 <table>
@@ -240,6 +243,7 @@ Forty-five AI-generated visual notes rebuilt on the 2026 FinOps Framework, cover
     </td>
   </tr>
 </table>
+
 ## Module 04: Capabilities in Action
 
 <table>
@@ -416,6 +420,7 @@ Forty-five AI-generated visual notes rebuilt on the 2026 FinOps Framework, cover
     <td align="center" valign="top" width="50%"></td>
   </tr>
 </table>
+
 ## Module 05: Scopes and Technology Categories
 
 <table>
@@ -460,6 +465,7 @@ Forty-five AI-generated visual notes rebuilt on the 2026 FinOps Framework, cover
     </td>
   </tr>
 </table>
+
 ## Module 06: Adopting FinOps
 
 <table>
