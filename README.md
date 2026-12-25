@@ -26,7 +26,7 @@
 
 **Who it's for:** people revising PRINCE2 7, TOGAF 10 or FinOps 2026 who want one page per idea before the long official guides.
 
-This is my public visual notebook: study notes on whatever I'm learning or breaking down, from enterprise frameworks to AI workflows and cloud architecture. They are study aids, not official courseware. I'm still studying for PRINCE2. Every page is AI-generated.
+These notes break down enterprise frameworks, AI workflows and cloud architecture, one idea at a time. They are study aids, not official courseware. I'm still studying for PRINCE2. Every page is AI-generated.
 
 ## Featured notes
 
@@ -107,7 +107,7 @@ Future note sets and standalone notes may cover Architecture as Code, AI Governa
     </td>
     <td valign="middle">
       <strong>Hi, I'm Marmi Grace Richardson.</strong><br />
-      I learn best when a dense idea fits on one page. Every page here is generated with Google Gemini, as an experiment in what its image generation can do. Trust me, my own handwriting would not have helped anyone. All of them use the same notebook style: a handwriting-style script, simple doodles, a four-colour marker palette (teal, orange, pink and sky blue) and one clear <strong>Key Insight</strong> at the bottom of every page.
+      A dense idea is easier to remember when it fits on one page. Every page here is generated with Google Gemini. Trust me, my own handwriting would not have helped anyone. All of them use the same notebook style: a handwriting-style script, simple doodles, a four-colour marker palette (teal, orange, pink and sky blue) and one clear <strong>Key Insight</strong> at the bottom of every page.
     </td>
   </tr>
 </table>
